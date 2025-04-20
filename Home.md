@@ -4,7 +4,7 @@ Welcome to the official documentation!
 This project is a production-grade, fully scalable microservices-based platform designed to book anything: movies, hotels, restaurants, and events.
 
 ## Key Sections
-- [Architecture](.High-Level-Architecture)
+- [Architecture](High-Level-Architecture)
 - [Services](./Services)
 - [Database](./Database)
 - [Infrastructure](./Infrastructure)
