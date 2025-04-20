@@ -16,4 +16,4 @@
 - GitHub Actions for CI/CD
 
 ## Architecture Diagram
-(PlantUML Diagrams Here)
+![Booking Architecture](architecture.png)
