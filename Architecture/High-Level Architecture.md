@@ -16,4 +16,4 @@
 - GitHub Actions for CI/CD
 
 ## Architecture Diagram
-![Booking Architecture](architecture.png)
+![Booking Architecture](Architecture/architecture.png)
